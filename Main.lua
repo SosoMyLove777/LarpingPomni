@@ -408,12 +408,12 @@ function BunnyHub:MakeWindow(WindowConfig)
 	if WindowConfig.IntroEnabled == nil then
 		WindowConfig.IntroEnabled = true
 	end
-	WindowConfig.IntroToggleIcon = WindowConfig.IntroToggleIcon or "rbxassetid://121361881741211"
+	WindowConfig.IntroToggleIcon = WindowConfig.IntroToggleIcon or "rbxassetid://89941224209323"
 	WindowConfig.IntroText = WindowConfig.IntroText or "BunnyHub Carregando..."
 	WindowConfig.CloseCallback = WindowConfig.CloseCallback or function() end
 	WindowConfig.ShowIcon = WindowConfig.ShowIcon or false
-	WindowConfig.Icon = WindowConfig.Icon or "rbxassetid://121361881741211"
-	WindowConfig.IntroIcon = WindowConfig.IntroIcon or "rbxassetid://121361881741211"
+	WindowConfig.Icon = WindowConfig.Icon or "rbxassetid://89941224209323"
+	WindowConfig.IntroIcon = WindowConfig.IntroIcon or "rbxassetid://89941224209323"
 	BunnyHub.Folder = WindowConfig.ConfigFolder
 	BunnyHub.SaveCfg = WindowConfig.SaveConfig
 
